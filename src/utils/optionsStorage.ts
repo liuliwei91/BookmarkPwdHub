@@ -5,7 +5,7 @@ export default new OptionsSync({
     defaults: {
         githubToken: '',
         gistID: '',
-        gistFileName: 'BookmarkHub',
+        gistFileName: 'BookmarkPwdHub',
         enableNotify: true,
         githubURL: 'https://api.github.com',
     },

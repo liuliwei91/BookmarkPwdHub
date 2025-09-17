@@ -9,10 +9,13 @@ export default defineConfig({
     name: "__MSG_extensionName__",
     description: "__MSG_extensionDescription__",
     default_locale: 'en',
-    permissions: ['storage', 'bookmarks', 'notifications'],
+    permissions: ['storage', 'bookmarks', 'notifications', 'activeTab', 'tabs', 'scripting'],
     host_permissions: ["https://*.github.com/", "https://*.githubusercontent.com/"],
     optional_host_permissions: [
       "*://*/*",
-    ]
+    ],
+    action: {
+      default_popup: "entrypoints/popup/index.html"
+    }
   }
 });

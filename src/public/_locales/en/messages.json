@@ -1,26 +1,38 @@
 {
     "extensionName": {
-        "message": "BookmarkHub - sync bookmarks ",
+        "message": "BookmarkPwdHub - Password Manager",
         "description": ""
     },
     "extensionDescription": {
-        "message": "BookmarkHub,sync bookmarks across different browsers",
+        "message": "BookmarkPwdHub, a secure password manager that syncs your passwords across devices",
         "description": ""
     },
     "uploadBookmarks": {
-        "message": "Upload Bookmarks",
+        "message": "Upload Data",
         "description": ""
     },
     "downloadBookmarks": {
-        "message": "DownLoad Bookmarks",
+        "message": "Download Data",
+        "description": ""
+    },
+    "uploadData": {
+        "message": "Upload Data",
+        "description": ""
+    },
+    "downloadData": {
+        "message": "Download Data",
+        "description": ""
+    },
+    "clearLocalData": {
+        "message": "Clear Local Data",
         "description": ""
     },
     "syncBookmarks": {
-        "message": "Sync Bookmarks",
+        "message": "Sync Data",
         "description": ""
     },
     "removeAllBookmarks": {
-        "message": "Remove All Bookmarks",
+        "message": "Clear Local Data",
         "description": ""
     },
     "settings": {
@@ -32,11 +44,11 @@
         "description": ""
     },
     "localCount": {
-        "message": "Local Bookmark Count",
+        "message": "Local Data Count",
         "description": ""
     },
     "remoteCount": {
-        "message": "Remote Bookmark Count",
+        "message": "Remote Data Count",
         "description": ""
     },
     "githubToken": {
@@ -72,19 +84,71 @@
         "description": ""
     },
     "uploadBookmarksDesc": {
-        "message": "Upload all the bookmarks of the local browser to the server",
+        "message": "Upload all local passwords and bookmarks to the server",
         "description": ""
     },
     "downloadBookmarksDesc": {
-        "message": "First clear the bookmarks in the local browser, and then download all the bookmarks on the server to the local browser",
+        "message": "Clear local data first, then download all data from the server",
         "description": ""
     },
     "syncBookmarksDesc": {
-        "message": "Merge all the bookmarks on the server into the local browser, and then upload them to the server",
+        "message": "Merge all server data into the local browser, then upload to server",
         "description": ""
     },
     "removeAllBookmarksDesc": {
-        "message": "Remove All Bookmarks, Please backup first",
+        "message": "Clear all local data, please backup first",
+        "description": ""
+    },
+    "confirmAction": {
+        "message": "Confirm Action",
+        "description": ""
+    },
+    "downloadConfirmMessage": {
+        "message": "This will clear all your local data and replace them with the ones from the server. Are you sure you want to continue?",
+        "description": ""
+    },
+    "cancel": {
+        "message": "Cancel",
+        "description": ""
+    },
+    "confirm": {
+        "message": "Confirm",
+        "description": ""
+    },
+    "passwordManager": {
+        "message": "Password Manager",
+        "description": ""
+    },
+    "masterPassword": {
+        "message": "Master Password",
+        "description": ""
+    },
+    "website": {
+        "message": "Website",
+        "description": ""
+    },
+    "username": {
+        "message": "Username",
+        "description": ""
+    },
+    "password": {
+        "message": "Password",
+        "description": ""
+    },
+    "addPassword": {
+        "message": "Add Password",
+        "description": ""
+    },
+    "editPassword": {
+        "message": "Edit Password",
+        "description": ""
+    },
+    "deletePassword": {
+        "message": "Delete Password",
+        "description": ""
+    },
+    "autoFill": {
+        "message": "Auto Fill",
         "description": ""
     }
 }

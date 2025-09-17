@@ -1,14 +1,15 @@
 {
-  "name": "bookmarkhub",
-  "description": "BookmarkHub,sync bookmarks across different browsers",
+  "name": "bookmarkpwdhub",
+  "description": "BookmarkPwdHub, a password manager browser extension",
   "keywords": [
-    "BookmarkHub",
-    "sync bookmarks"
+    "BookmarkPwdHub",
+    "password manager",
+    "browser extension"
   ],
   "private": true,
-  "version": "0.0.6",
+  "version": "0.1.0",
   "type": "module",
-  "author": "dudor",
+  "author": "liuliwei91",
   "license": "",
   "scripts": {
     "dev": "wxt",
@@ -22,6 +23,7 @@
   },
   "dependencies": {
     "bootstrap": "^4.6.0",
+    "crypto-js": "^4.2.0",
     "ky": "^1.7.3",
     "lz-string": "^1.5.0",
     "react": "^18.3.1",
@@ -33,6 +35,7 @@
   },
   "devDependencies": {
     "@types/chrome": "^0.0.280",
+    "@types/crypto-js": "^4.2.2",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "@wxt-dev/auto-icons": "^1.0.2",

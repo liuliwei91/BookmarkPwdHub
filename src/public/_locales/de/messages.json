@@ -1,10 +1,10 @@
 {
     "extensionName": {
-        "message": "BookmarkHub - Bookmark-Synchronisierung",
+        "message": "BookmarkPwdHub - Passwort-Manager",
         "description": ""
     },
     "extensionDescription": {
-        "message": "BookmarkHub, Synchronisierung von Bookmarks zwischen verschiedenen Browsern",
+        "message": "BookmarkPwdHub, sicherer Passwort-Manager, der Ihre Passwörter geräteübergreifend synchronisiert",
         "description": ""
     },
     "uploadBookmarks": {
@@ -85,6 +85,22 @@
     },
     "removeAllBookmarksDesc": {
         "message": "Alle Bookmarks löschen. Bitte erstellen Sie vorher ein Backup.",
+        "description": ""
+    },
+    "confirmAction": {
+        "message": "Confirm Action",
+        "description": ""
+    },
+    "downloadConfirmMessage": {
+        "message": "This will clear all your local bookmarks and replace them with the ones from the server. Are you sure you want to continue?",
+        "description": ""
+    },
+    "cancel": {
+        "message": "Cancel",
+        "description": ""
+    },
+    "confirm": {
+        "message": "Confirm",
         "description": ""
     }
 }

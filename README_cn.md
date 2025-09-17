@@ -2,15 +2,15 @@
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
-  <a href="https://github.com/dudor/BookmarkHub">
-    <img src="images/icon128.png" alt="BookmarkHub" >
+  <a href="https://github.com/liuliwei91/BookmarkPwdHub">
+    <img src="images/icon128.png" alt="BookmarkPwdHub" >
   </a>
 
-  <h1 align="center">BookmarkHub</h1>
+  <h1 align="center">BookmarkPwdHub</h1>
   <p align="center">
-    BookmarkHub 是一款浏览器插件，可以在不同浏览器之间同步你的书签。
+    BookmarkPwdHub 是一款安全的密码管理器浏览器扩展，可以跨设备同步您的密码和书签。
     <br />
-    <a href="https://github.com/dudor/BookmarkHub/issues">反馈问题</a>
+    <a href="https://github.com/liuliwei91/BookmarkPwdHub/issues">反馈问题</a>
     ·
     <a href="/README_cn.md">简体中文</a>
     ·
@@ -35,48 +35,69 @@
 <!-- ABOUT THE PROJECT -->
 ## 关于 
 
-BookmarkHub 是一款浏览器插件，可以在不同浏览器之间同步你的书签。
+本项目 fork 自[BookmarkHub](https://github.com/dudor/BookmarkHub)
+
+BookmarkPwdHub 是一款安全的密码管理器浏览器扩展，帮助您在不同浏览器和设备之间管理和同步密码及书签。
 
 适用于各大主流浏览器，如 Chrome、Firefox、Microsoft Edge 等。
 
-它使用 GitHub 的 Gist 记录来存储浏览器的书签，可以放心安全的使用。
+它使用 GitHub 的 Gist 来安全存储加密的密码数据和书签，通过 AES 加密确保您的敏感信息安全。
 
-![BookmarkHub](images/3.gif)
+![BookmarkPwdHub](images/3.gif)
 
-![BookmarkHub](images/1.png)
+![BookmarkPwdHub](images/1.png)
 
-![BookmarkHub](images/2.png)
+![BookmarkPwdHub](images/2.png)
 
 ## 功能
-* 不需要注册特殊账号，只需要用你的 GitHub 账号的Token和Gist
-* 一键上传下载书签
-* 一键清空本地所有书签
-* 支持跨电脑跨浏览器同步书签
-* 支持显示本地和远程书签的数量
+* **安全密码管理**：使用 AES 加密存储和管理密码
+* **自动表单填充**：自动填充网站登录表单
+* **跨设备同步**：在浏览器和设备之间同步密码和书签
+* **无需注册**：只需要使用您的 GitHub 账号 Token 和 Gist
+* **多语言支持**：支持 11 种语言
+* **书签管理**：与密码一起导入、导出和同步书签
+* **离线访问**：即使在离线状态下也能访问加密数据
 
 ## 下载安装
-> 本插件需要把书签存储到 Gist 中，所以请确保有 GitHub 账号或可以通过网络注册 GitHub 账号。
-* [Chrome 浏览器](https://chrome.google.com/webstore/detail/bookmarkhub-sync-bookmark/fohimdklhhcpcnpmmichieidclgfdmol)
-* [Firefox 浏览器](https://addons.mozilla.org/zh-CN/firefox/addon/BookmarkHub/)
-* [Microsoft Edge 浏览器](https://microsoftedge.microsoft.com/addons/detail/BookmarkHub/fdnmfpogadcljhecfhdikdecbkggfmgk)
-* [其他基于 Chromium 内核的浏览器](https://chrome.google.com/webstore/detail/bookmarkhub-sync-bookmark/fohimdklhhcpcnpmmichieidclgfdmol)
+> 本扩展需要将数据存储到 GitHub Gist 中，所以请确保有 GitHub 账号。
+
+### 从源码安装（开发版）
+1. 克隆此仓库
+2. 安装依赖：`pnpm install`
+3. 为您的浏览器构建：
+   - Chrome：`pnpm run build`
+   - Firefox：`pnpm run build:firefox`
+4. 在浏览器的开发者模式中加载扩展
+
+### 浏览器商店（即将推出）
+* Chrome 网上应用店
+* Firefox 附加组件
+* Microsoft Edge 附加组件
+* 其他基于 Chromium 的浏览器
 
 <!-- USAGE EXAMPLES -->
 ## 使用方法
 
-1. [登陆](https://github.com/login) GitHub，如果没有账号请点此[注册](https://github.com/join)。
-2. [创建一个可以管理 gist 的 token](https://github.com/settings/tokens/new)。
-3. [创建一个私有的 gist](https://gist.github.com)。__注意：如果是公开的 gist，你的书签是可以被他人搜索到的。__
-4. 在浏览器的应用商店下载 BookmarkHub，点击插件的设置按钮，在弹出的设置窗口填入 token 和 gist ID，然后你就可以上传下载书签了。
+### 初始设置
+1. [登录 GitHub](https://github.com/login) - 如果没有账号，请[点此注册](https://github.com/join)
+2. [创建个人访问令牌](https://github.com/settings/tokens/new)，需要 gist 权限
+3. [创建私有 gist](https://gist.github.com) - **重要：使用私有 gist 保护数据安全**
+4. 安装 BookmarkPwdHub 扩展
+5. 打开扩展设置并配置：
+   - GitHub Token
+   - Gist ID
+   - Gist 文件名
 
-<!-- ROADMAP -->
-## 待实现的功能
+### 密码管理
+1. 通过密码管理标签页添加密码条目
+2. 在网站上使用自动填充功能
+3. 使用上传/下载功能在设备间同步数据
 
-- [ ] 自动同步书签
-- [ ] 支持 webdav 协议
-- [ ] 移动端
-- [ ] 导入导出
-- [ ] 分享书签
+### 安全最佳实践
+- 保护好您的 GitHub token
+- 仅使用私有 gist
+- 定期备份数据
+
 
 
 <!-- LICENSE -->
@@ -87,9 +108,9 @@ See `LICENSE` for more information.
 <!-- CONTACT -->
 ## Contact
 
-dudor
+liuliwei91
 
-Project Link: [https://github.com/dudor/BookmarkHub](https://github.com/dudor/BookmarkHub)
+Project Link: [https://github.com/liuliwei91/BookmarkPwdHub](https://github.com/liuliwei91/BookmarkPwdHub)
 
 
 

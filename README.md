@@ -2,15 +2,15 @@
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
-  <a href="https://github.com/dudor/BookmarkHub">
-    <img src="images/icon128.png" alt="BookmarkHub" >
+  <a href="https://github.com/liuliwei91/BookmarkPwdHub">
+    <img src="images/icon128.png" alt="BookmarkPwdHub" >
   </a>
 
-  <h1 align="center">BookmarkHub</h1>
+  <h1 align="center">BookmarkPwdHub</h1>
   <p align="center">
-    BookmarkHub is a browser plug-in that can synchronize your bookmarks between different browsers.
+    BookmarkPwdHub is a secure password manager browser extension that syncs your passwords and bookmarks across devices.
     <br />
-    <a href="https://github.com/dudor/BookmarkHub/issues">Feedback</a>
+    <a href="https://github.com/liuliwei91/BookmarkPwdHub/issues">Feedback</a>
     ·
     <a href="/README_cn.md">简体中文</a>
     ·
@@ -35,49 +35,68 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project 
 
-BookmarkHub is a browser plug-in that can synchronize your bookmarks between different browsers.
+This project fork from [BookmarkHub](https://github.com/dudor/BookmarkHub)
 
-For major browsers such as Chrome, Firefox, Microsoft Edge, and more.
+BookmarkPwdHub is a secure password manager browser extension that helps you manage and synchronize your passwords and bookmarks across different browsers and devices.
 
-It uses GitHub's Gist records to store browser bookmarks for safe and secure use.
+Supports major browsers such as Chrome, Firefox, Microsoft Edge, and more.
 
-![BookmarkHub](images/3.gif)
+It uses GitHub's Gist to securely store encrypted password data and bookmarks, ensuring your sensitive information is protected with AES encryption.
 
-![BookmarkHub](images/1.png)
+![BookmarkPwdHub](images/3.gif)
 
-![BookmarkHub](images/2.png)
+![BookmarkPwdHub](images/1.png)
+
+![BookmarkPwdHub](images/2.png)
 
 ## Features
-* No registration required, just use the Token and Gist of your GitHub account
-* Easy to upload and download bookmarks with one click
-* Clear all local bookmarks with one click
-* Support cross-machine and cross-browser synchronization of bookmarks
-* Support to display the number of local and remote bookmarks
+* **Secure Password Management**: Store and manage passwords with AES encryption
+* **Auto-fill Forms**: Automatically fill login forms on websites
+* **Cross-device Sync**: Synchronize passwords and bookmarks across browsers and devices
+* **No Registration Required**: Uses your GitHub account's Token and Gist
+* **Multi-language Support**: Available in 11 languages
+* **Bookmark Management**: Import, export, and sync bookmarks alongside passwords
 
 
 ## Installation
-> This plug-in requires bookmarks to be stored in Gist, so make sure you have a GitHub account or register your GitHub account over the network.
-* [Chrome](https://chrome.google.com/webstore/detail/bookmarkhub-sync-bookmark/fohimdklhhcpcnpmmichieidclgfdmol)
-* [Firefox](https://addons.mozilla.org/en/firefox/addon/BookmarkHub/)
-* [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/BookmarkHub/fdnmfpogadcljhecfhdikdecbkggfmgk)
-* [Other browsers based on the Chromium kernel](https://chrome.google.com/webstore/detail/bookmarkhub-sync-bookmark/fohimdklhhcpcnpmmichieidclgfdmol)
+> This extension requires data to be stored in GitHub Gist, so make sure you have a GitHub account.
+
+### From Source (Development)
+1. Clone this repository
+2. Install dependencies: `pnpm install`
+3. Build for your browser:
+   - Chrome: `pnpm run build`
+   - Firefox: `pnpm run build:firefox`
+4. Load the extension in your browser's developer mode
+
+### Browser Stores (Coming Soon)
+* Chrome Web Store
+* Firefox Add-ons
+* Microsoft Edge Add-ons
+* Other Chromium-based browsers
 
 <!-- USAGE EXAMPLES -->
 ## Usage
 
-1. [Login](https://github.com/login) GitHub，If you don't have an account, please [click here to register](https://github.com/join)。
-2. [Create a token that manages the gist](https://github.com/settings/tokens/new)。
-3. [Create a secret gist](https://gist.github.com)。__Note: If it's a public gist, your bookmarks can be searched by others。__
-4. Download BookmarkHub in the browser store, click the plug-in's settings button, fill in the token and gist ID in the pop-up settings window, and you can upload the download bookmark。
+### Initial Setup
+1. [Login to GitHub](https://github.com/login) - If you don't have an account, [register here](https://github.com/join)
+2. [Create a personal access token](https://github.com/settings/tokens/new) with gist permissions
+3. [Create a private gist](https://gist.github.com) - **Important: Use a private gist to keep your data secure**
+4. Install BookmarkPwdHub extension
+5. Open extension settings and configure:
+   - GitHub Token
+   - Gist ID
+   - Gist filename
 
-<!-- ROADMAP -->
-## Roadmap
+### Password Management
+1. Add password entries through the password management tab
+2. Use auto-fill feature on websites
+3. Sync your data across devices using the upload/download functions
 
-- [ ] Automatically sync bookmarks
-- [ ] Support webdav protocol
-- [ ] Mobile app
-- [ ] Import and Export
-- [ ] Share bookmarks
+### Security Best Practices
+- Keep your GitHub token secure
+- Use private gists only
+- Regularly backup your data
 
 <!-- LICENSE -->
 ## License
@@ -89,9 +108,9 @@ See `LICENSE` for more information.
 <!-- CONTACT -->
 ## Contact
 
-dudor
+liuliwei91
 
-Project Link: [https://github.com/dudor/BookmarkHub](https://github.com/dudor/BookmarkHub)
+Project Link: [https://github.com/liuliwei91/BookmarkPwdHub](https://github.com/liuliwei91/BookmarkPwdHub)
 
 
 

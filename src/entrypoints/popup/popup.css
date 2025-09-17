@@ -38,3 +38,36 @@
 .dropdown-item-text a {
     color: inherit;
 }
+
+/* Modal styles */
+.modal-dialog {
+    margin: 1rem auto;
+    max-width: 300px;
+}
+
+.modal-content {
+    font-size: 12px;
+}
+
+.modal-header {
+    padding: 0.5rem 1rem;
+}
+
+.modal-title {
+    font-size: 14px;
+}
+
+.modal-body {
+    padding: 0.75rem 1rem;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.modal-footer {
+    padding: 0.5rem 1rem;
+}
+
+.btn {
+    font-size: 12px;
+    padding: 0.25rem 0.5rem;
+}

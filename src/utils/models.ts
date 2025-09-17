@@ -15,11 +15,36 @@ export class BookmarkInfo {
         this.children = children;
     }
 }
+
+export class PasswordEntry {
+    id: string = "";
+    website: string = "";        // 网站URL
+    username: string = "";       // 用户名
+    password: string = "";       // 加密后的密码
+    title: string = "";          // 条目标题
+    notes: string = "";          // 备注
+    dateCreated: number = Date.now();  // 创建时间
+    dateModified: number = Date.now(); // 修改时间
+    
+    public constructor(website: string, username: string, password: string, title?: string) {
+        this.website = website;
+        this.username = username;
+        this.password = password; // 注意：这里应该是加密后的密码
+        this.title = title || website;
+        this.id = this.generateId();
+    }
+    
+    private generateId(): string {
+        return Math.random().toString(36).substring(2, 15) + Math.random().toString(36).substring(2, 15);
+    }
+}
+
 export class SyncDataInfo {
     browser: string = "chrome";
     version: string = "1.0.0";
     createDate: number = Date.now();
     bookmarks: BookmarkInfo[] | undefined = [];
+    passwords: PasswordEntry[] | undefined = []; // 添加密码数据
 }
 
 export enum BrowserType { FIREFOX, CHROME, EDGE }

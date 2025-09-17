@@ -1,10 +1,10 @@
 {
     "extensionName": {
-        "message": "BookmarkHub - 북마크 동기화",
+        "message": "BookmarkPwdHub - 비밀번호 매니저",
         "description": ""
     },
     "extensionDescription": {
-        "message": "BookmarkHub, 다양한 브라우저 간 북마크 동기화",
+        "message": "BookmarkPwdHub, 디바이스 간 비밀번호를 동기화하는 보안 비밀번호 매니저",
         "description": ""
     },
     "uploadBookmarks": {
@@ -85,6 +85,22 @@
     },
     "removeAllBookmarksDesc": {
         "message": "모든 북마크를 삭제합니다. 사전에 백업하세요.",
+        "description": ""
+    },
+    "confirmAction": {
+        "message": "Confirm Action",
+        "description": ""
+    },
+    "downloadConfirmMessage": {
+        "message": "This will clear all your local bookmarks and replace them with the ones from the server. Are you sure you want to continue?",
+        "description": ""
+    },
+    "cancel": {
+        "message": "Cancel",
+        "description": ""
+    },
+    "confirm": {
+        "message": "Confirm",
         "description": ""
     }
 }
