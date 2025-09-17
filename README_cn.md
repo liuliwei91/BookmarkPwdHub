@@ -33,7 +33,8 @@
 </details>
 
 <!-- ABOUT THE PROJECT -->
-## 关于 
+## 关于
+# 本项目未上架谷歌商店，请下载Releases中的压缩包解压后，使用谷歌开发者模式加载。 
 
 本项目 fork 自[BookmarkHub](https://github.com/dudor/BookmarkHub)
 

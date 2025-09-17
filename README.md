@@ -34,6 +34,7 @@
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project 
+# This project is not available on Google Play. Please download the compressed package from the Releases section, extract it, and load it using Google's Developer Mode.
 
 This project fork from [BookmarkHub](https://github.com/dudor/BookmarkHub)
 
